@@ -21,7 +21,7 @@ The configured admin email defaults to `admin@gmail.com`. The password must be c
 - Profile / hero
 - About paragraphs
 - Stats
-- Credentials
+- Services
 - Photos and videos
 - Testimonials
 - WhatsApp, Instagram and email

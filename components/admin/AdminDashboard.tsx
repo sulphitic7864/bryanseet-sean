@@ -31,7 +31,7 @@ const tabs = [
   ["general", "General"],
   ["about", "About"],
   ["stats", "Stats"],
-  ["credentials", "Credentials"],
+  ["credentials", "Services"],
   ["media", "Events & Moments"],
   ["testimonials", "Testimonials"],
   ["contact", "Contact"],
@@ -464,7 +464,7 @@ export default function AdminDashboard() {
           )}
 
           {activeTab === "credentials" && (
-            <Card title="Credentials" text="Manage professional awards, clubs, and qualifications.">
+            <Card title="Services" text="Manage the entries shown in the Services section.">
               <div className="grid gap-4">
                 {draft.credentials.map((item, index) => (
                   <div key={index} className="grid gap-4 rounded-2xl border border-neutral-200 p-4 dark:border-neutral-800 md:grid-cols-2">
@@ -473,7 +473,7 @@ export default function AdminDashboard() {
                     <div className="md:col-span-2"><DeleteButton onClick={() => patch("credentials", draft.credentials.filter((_, itemIndex) => itemIndex !== index))} /></div>
                   </div>
                 ))}
-                <AddButton onClick={() => patch("credentials", [...draft.credentials, { title: "", detail: "" }])}>Add credential</AddButton>
+                <AddButton onClick={() => patch("credentials", [...draft.credentials, { title: "", detail: "" }])}>Add service</AddButton>
               </div>
             </Card>
           )}

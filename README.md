@@ -7,7 +7,7 @@ This project is a Next.js 16 + Tailwind CSS portfolio with a Firebase-powered ad
 - Main profile: name, role, MAS number, hero text, portrait
 - About paragraphs
 - Statistics
-- Credentials / awards
+- Services
 - Event photos and videos
 - Testimonials and client photos
 - WhatsApp, Instagram and email contact details

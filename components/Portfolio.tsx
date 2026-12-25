@@ -96,10 +96,10 @@ export function Hero() {
               <MessageCircle size={18} /> WhatsApp Edmund
             </a>
             <Link
-              href="/#credentials"
+              href="/#services"
               className="rounded-xl border border-[#d5c7a2] bg-white/60 px-5 py-3 font-bold text-[#0d1b2a] transition hover:bg-[#fffaf0] dark:border-[#3a3a3a] dark:bg-[#111111] dark:text-[#f8fafc] dark:hover:bg-[#1a1a1a]"
             >
-              View credentials
+              View services
             </Link>
           </div>
           <div className="mt-9 grid max-w-xl grid-cols-3 gap-3">
@@ -192,12 +192,12 @@ export function About() {
   );
 }
 
-export function Credentials() {
+export function Services() {
   const { content: siteContent } = useSiteContent();
   return (
-    <Container id="credentials" className="py-16">
+    <Container id="services" className="py-16">
       <SectionHeading
-        eyebrow="Credentials"
+        eyebrow="Services"
         title="Professional milestones"
         text="Recognition reflects consistent service, professional development, and the trust clients place in the relationship."
       />
@@ -397,7 +397,7 @@ export default function Portfolio() {
     <>
       <Hero />
       <About />
-      <Credentials />
+      <Services />
       <MediaGallery />
       <Testimonials />
       <Contact />

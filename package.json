@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "copy-content-to-sean": "node scripts/copy-edmund-to-sean.cjs"
   },
   "dependencies": {
     "firebase": "^12.17.1",

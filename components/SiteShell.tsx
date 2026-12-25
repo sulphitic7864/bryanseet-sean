@@ -9,7 +9,7 @@ import SafeImage from "./SafeImage";
 
 const links = [
   ["About", "#about"],
-  ["Credentials", "#credentials"],
+  ["Services", "#services"],
   ["Events", "#events"],
   ["Testimonials", "#testimonials"],
   ["Contact", "#contact"],
