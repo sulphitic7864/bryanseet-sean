@@ -30,7 +30,7 @@ The configured admin email defaults to `admin@gmail.com`. The password must be c
 
 All editable website data is stored in:
 
-`site/content`
+`sean/content`
 
 The local `data/siteContent.ts` object is only the initial seed/fallback. After Firebase is configured, the first admin save creates the Firestore document and public pages subscribe to it.
 

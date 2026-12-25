@@ -14,11 +14,11 @@ This project is a Next.js 16 + Tailwind CSS portfolio with a Firebase-powered ad
 
 All public website content is stored in one Firestore document:
 
-`site/content`
+`sean/content`
 
 Images and videos are stored through public URLs entered in the admin dashboard. The project does not perform direct file uploads.
 
-The local `data/siteContent.ts` object is only a safe fallback and initial seed. It contains no admin password. Firestore is authoritative whenever `site/content` exists and contains data; local values are not merged into an existing Firestore document.
+The local `data/siteContent.ts` object is only a safe fallback and initial seed. It contains no admin password. Firestore is authoritative whenever `sean/content` exists and contains data; local values are not merged into an existing Firestore document.
 
 ## 1. Install
 
@@ -55,7 +55,7 @@ Deploy/paste the included `firestore.rules` into Firestore Rules.
 
 The included rules:
 
-- allow anyone to read the public `edmund/content` document;
+- allow anyone to read the public `sean/content` document;
 - allow only the authenticated `edmund.chong1909@gmail.com` user to create/update/delete it.
 
 If you change `NEXT_PUBLIC_ADMIN_EMAIL`, also change the email in the rule file. Environment variables are not available inside Firebase Security Rules.
@@ -82,7 +82,7 @@ Go to:
 
 Sign in with the Firebase admin account. The dashboard provides tabs for each content area. Add/edit/delete items, then click **Save changes**.
 
-If Firestore is empty, the dashboard loads the local seed content. You can click **Create Firestore content** immediately, even before editing anything. After `site/content` exists, the dashboard and public website use that Firestore document only. If a Firestore field is intentionally blank or an array is intentionally empty, the local file will not refill it.
+If Firestore is empty, the dashboard loads the local seed content. You can click **Create Firestore content** immediately, even before editing anything. After `sean/content` exists, the dashboard and public website use that Firestore document only. If a Firestore field is intentionally blank or an array is intentionally empty, the local file will not refill it.
 
 ## Important security point
 

@@ -6,7 +6,7 @@ service cloud.firestore {
         && request.auth.token.email == "edmund.chong1909@gmail.com";
     }
 
-    match /edmund/content {
+    match /sean/content {
       allow read: if true;
       allow create, update, delete: if isAdmin();
     }

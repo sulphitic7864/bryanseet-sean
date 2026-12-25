@@ -16,7 +16,7 @@ export default function AppChrome({ children }: { children: ReactNode }) {
   }
 
   // Never render local fallback content while we are still waiting to learn
-  // whether Firestore has an edmund/content document.
+  // whether Firestore has an sean/content document.
   if (loading) {
     return (
       <main className="grid min-h-screen place-items-center bg-[#f7f4ee] px-6 text-[#0b1d2d] dark:bg-black dark:text-[#f8fafc]">
@@ -45,7 +45,7 @@ export default function AppChrome({ children }: { children: ReactNode }) {
           <p className="mt-3 text-xs leading-5 text-[#536076] dark:text-[#dfe8f1]">
             Check the Firebase configuration and Firestore rules for the
             <code className="mx-1 rounded bg-[#0b1d2d]/5 px-1.5 py-0.5 dark:bg-white/10">
-              edmund/content
+              sean/content
             </code>
             document.
           </p>
